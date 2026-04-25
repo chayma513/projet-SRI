@@ -1,0 +1,27 @@
+# Mini Projet - Système de Recherche d'Information
+
+# Description
+Ce projet est un moteur de recherche simple qui permet de rechercher des documents à partir d’une requête utilisateur.
+
+#  Structure du projet
+- collections/ → documents (PDF, TXT, DOCX, HTML)
+- indexation/ → extraction et traitement du texte
+- modeles/ → modèles de recherche (booléen, vectoriel, flou)
+- interface/ → interface utilisateur (Tkinter)
+
+#  Fonctionnalités
+- Extraction du texte des documents
+- Prétraitement (stopwords, stemming)
+- Indexation TF-IDF
+- Recherche avec plusieurs modèles
+- Affichage des résultats
+
+#  Comment exécuter
+1. Installer les bibliothèques :
+   pip install PyPDF2 nltk scikit-learn pandas python-docx
+
+2. Lancer le fichier principal :
+   python main.py
+
+#  Auteur
+Projet réalisé dans le cadre de TP SRI
